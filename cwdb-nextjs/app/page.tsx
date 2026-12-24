@@ -43,6 +43,10 @@ export default function HomePage() {
 
   const newsItems = [
     { 
+      text: 'जिला उद्योग केंद्र, जोधपुर (DIC, Jodhpur) द्वारा आयोजित मेले हेतु आवेदन आमंत्रित करने संबंधी सूचना।', 
+      link: '/files/जिला उद्योग केन्_द्र, जोधपुर (DIC, Jodhpur) द्वारा आयोजित मेले के लिए आवेदन की सूचना। .pdf' 
+    },
+    { 
       text: 'Swachhta Hi Seva Vishesh Abhiyan Report', 
       link: '/files/Swachhata_Hi_Seva2026.pdf' 
     },
